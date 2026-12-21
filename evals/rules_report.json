@@ -1,0 +1,401 @@
+{
+  "judge": "structured-rules",
+  "cases": 50,
+  "precision": 0.636,
+  "recall": 1.0,
+  "f1": 0.778,
+  "f1_95_interval": [
+    0.638,
+    0.893
+  ],
+  "always_possible": {
+    "precision": 0.42,
+    "recall": 1.0,
+    "f1": 0.592
+  },
+  "criterion_types": {
+    "biomarkers": {
+      "labelled": 14,
+      "errors": 5,
+      "wrong_uncertain": 5
+    },
+    "comorbidities_and_infections": {
+      "labelled": 3,
+      "errors": 2,
+      "wrong_uncertain": 2
+    },
+    "demographics_and_language": {
+      "labelled": 3,
+      "errors": 2,
+      "wrong_uncertain": 2
+    },
+    "disease_extent": {
+      "labelled": 7,
+      "errors": 4,
+      "wrong_uncertain": 4
+    },
+    "pathology": {
+      "labelled": 7,
+      "errors": 1,
+      "wrong_uncertain": 1
+    },
+    "performance_and_cardiac": {
+      "labelled": 4,
+      "errors": 1,
+      "wrong_uncertain": 1
+    },
+    "prior_malignancy": {
+      "labelled": 4,
+      "errors": 4,
+      "wrong_uncertain": 4
+    },
+    "surgery_and_margins": {
+      "labelled": 4,
+      "errors": 2,
+      "wrong_uncertain": 2
+    },
+    "treatment_history": {
+      "labelled": 9,
+      "errors": 8,
+      "wrong_uncertain": 8
+    }
+  },
+  "criterion_errors": [
+    {
+      "patient_id": "SYN-A01",
+      "type": "biomarkers",
+      "ordinal": 2,
+      "criterion": "Patients with unresectable PIK3CA-mutated HR-positive HER2-negative recurrent or metastatic breast cancer;",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-A01",
+      "type": "treatment_history",
+      "ordinal": 9,
+      "criterion": "Previously treated with fulvestrant or PI3K/AKT/mTOR inhibitors;",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-A03",
+      "type": "biomarkers",
+      "ordinal": 2,
+      "criterion": "Patients with unresectable PIK3CA-mutated HR-positive HER2-negative recurrent or metastatic breast cancer;",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-A05",
+      "type": "comorbidities_and_infections",
+      "ordinal": 15,
+      "criterion": "Coexisting uncontrolled accompanying diseases, including but not limited to: history of type I diabetes or uncontrolled type II diabetes, presence of active infection, severe cardiovascular or cerebrovascular diseases, etc;",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-A07",
+      "type": "disease_extent",
+      "ordinal": 10,
+      "criterion": "Presence of untreated or active central nervous system (CNS) metastases;",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-A09",
+      "type": "treatment_history",
+      "ordinal": 9,
+      "criterion": "Previously treated with fulvestrant or PI3K/AKT/mTOR inhibitors;",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-A10",
+      "type": "disease_extent",
+      "ordinal": 5,
+      "criterion": "At least one measurable lesion as per RECIST v1.1, or only bone metastases;",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B01",
+      "type": "biomarkers",
+      "ordinal": 2,
+      "criterion": "Histologically confirmed triple-negative phenotype: ER \\< 1 %, PR \\< 1 % by IHC, HER2 negative (IHC 0/1+ or IHC 2+ with ISH negative).",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B01",
+      "type": "treatment_history",
+      "ordinal": 4,
+      "criterion": "Completed 2 cycles of standard neoadjuvant chemotherapy (taxane ± anthracycline ± platinum) and assessed as non-responder: stable disease (SD) or progressive disease (PD) by RECIST 1.1.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B02",
+      "type": "treatment_history",
+      "ordinal": 4,
+      "criterion": "Completed 2 cycles of standard neoadjuvant chemotherapy (taxane ± anthracycline ± platinum) and assessed as non-responder: stable disease (SD) or progressive disease (PD) by RECIST 1.1.",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B04",
+      "type": "disease_extent",
+      "ordinal": 3,
+      "criterion": "Clinical stage II-III (T2-4 or N1-3, M0).",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B06",
+      "type": "treatment_history",
+      "ordinal": 13,
+      "criterion": "Prior radiotherapy to the breast or chest wall.",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B09",
+      "type": "prior_malignancy",
+      "ordinal": 10,
+      "criterion": "Any other malignancy requiring treatment within the past 3 years (except adequately treated basal-cell skin carcinoma or cervical CIS).",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-B10",
+      "type": "biomarkers",
+      "ordinal": 2,
+      "criterion": "Histologically confirmed triple-negative phenotype: ER \\< 1 %, PR \\< 1 % by IHC, HER2 negative (IHC 0/1+ or IHC 2+ with ISH negative).",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-C01",
+      "type": "demographics_and_language",
+      "ordinal": 2,
+      "criterion": "Females at least 50 years of age with unifocal cT1N0 breast cancer on mammography, ultrasound and MRI.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-C05",
+      "type": "pathology",
+      "ordinal": 5,
+      "criterion": "On tumor biopsy:",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-C06",
+      "type": "demographics_and_language",
+      "ordinal": 12,
+      "criterion": "Adequate communication and understanding skills of the Dutch language.",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-C08",
+      "type": "prior_malignancy",
+      "ordinal": 16,
+      "criterion": "Previous history of breast cancer or DCIS.",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-C09",
+      "type": "prior_malignancy",
+      "ordinal": 17,
+      "criterion": "Other type of malignancy within 5 years before breast cancer diagnosis. Patients with adequately treated malignancy longer than 5 years before breast cancer diagnosis are eligible for inclusion.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-D01",
+      "type": "performance_and_cardiac",
+      "ordinal": 10,
+      "criterion": "Left ventricular ejection fraction (LVEF) ≥ 45% and no uncontrolled cardiac arrhythmia.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-D02",
+      "type": "biomarkers",
+      "ordinal": 5,
+      "criterion": "Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-D05",
+      "type": "disease_extent",
+      "ordinal": 13,
+      "criterion": "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-D07",
+      "type": "treatment_history",
+      "ordinal": 14,
+      "criterion": "Prior gene-modified cellular therapy (e.g., CAR-T or CAR-NK) within 6 months or unresolved grade ≥ 2 toxicity from prior cellular therapy.",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-D08",
+      "type": "treatment_history",
+      "ordinal": 14,
+      "criterion": "Prior gene-modified cellular therapy (e.g., CAR-T or CAR-NK) within 6 months or unresolved grade ≥ 2 toxicity from prior cellular therapy.",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-D10",
+      "type": "comorbidities_and_infections",
+      "ordinal": 16,
+      "criterion": "Uncontrolled infection, including uncontrolled HBV, HCV, or HIV infection (controlled infections may be eligible per investigator).",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-E01",
+      "type": "surgery_and_margins",
+      "ordinal": 11,
+      "criterion": "Minimum microscopic margins of non-cancerous tissue of 2mm (excluding deep margin when in deep fascia)",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-E04",
+      "type": "surgery_and_margins",
+      "ordinal": 11,
+      "criterion": "Minimum microscopic margins of non-cancerous tissue of 2mm (excluding deep margin when in deep fascia)",
+      "expected": "violated",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-E06",
+      "type": "prior_malignancy",
+      "ordinal": 14,
+      "criterion": "Previous malignancy (except non-melanomatous skin cancer)",
+      "expected": "satisfied",
+      "predicted": "uncertain"
+    },
+    {
+      "patient_id": "SYN-E07",
+      "type": "treatment_history",
+      "ordinal": 17,
+      "criterion": "Neoadjuvant chemotherapy",
+      "expected": "violated",
+      "predicted": "uncertain"
+    }
+  ],
+  "confusion": {
+    "true_possible": 21,
+    "missed_possible": 0,
+    "wrongly_possible": 12,
+    "true_ruled_out": 17
+  },
+  "all_criterion_verdicts": {
+    "satisfied": 101,
+    "uncertain": 871,
+    "violated": 16
+  },
+  "key_criteria_correct": {
+    "satisfied": "4/21",
+    "uncertain": "6/6",
+    "violated": "16/28"
+  },
+  "rejected_verdicts": "0/988",
+  "sent_to_human_review": 33,
+  "errors": [
+    {
+      "patient_id": "SYN-A03",
+      "nct_id": "NCT07207070",
+      "expected": "ruled_out",
+      "rationale": "The tumour has no PIK3CA mutation.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-A05",
+      "nct_id": "NCT07207070",
+      "expected": "ruled_out",
+      "rationale": "The criterion names a history of type I diabetes.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-A09",
+      "nct_id": "NCT07207070",
+      "expected": "ruled_out",
+      "rationale": "Everolimus is an mTOR inhibitor.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-B02",
+      "nct_id": "NCT07457359",
+      "expected": "ruled_out",
+      "rationale": "Only non-responders may enter.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-B04",
+      "nct_id": "NCT07457359",
+      "expected": "ruled_out",
+      "rationale": "The trial requires M0 disease.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-B06",
+      "nct_id": "NCT07457359",
+      "expected": "ruled_out",
+      "rationale": "Earlier radiotherapy covered the chest wall.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-C05",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "Grade 3 fails one part of the biopsy group.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-C06",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "The patient does not speak Dutch.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-C08",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "Earlier DCIS is excluded.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-D07",
+      "nct_id": "NCT07486089",
+      "expected": "ruled_out",
+      "rationale": "CAR-T was given within 6 months.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-E04",
+      "nct_id": "NCT04669873",
+      "expected": "ruled_out",
+      "rationale": "The margin is below 2 mm.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-E07",
+      "nct_id": "NCT04669873",
+      "expected": "ruled_out",
+      "rationale": "Neoadjuvant chemotherapy is excluded.",
+      "ruled_out_by": []
+    }
+  ]
+}

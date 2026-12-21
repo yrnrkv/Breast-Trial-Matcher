@@ -10,10 +10,12 @@ from pathlib import Path
 import openai
 from pydantic import BaseModel
 
-from .astra import AstraJudge, estimate_cost
+from .astra import AstraJudge, CascadeJudge, estimate_cascade_cost, estimate_cost
 from .baseline import KeywordJudge
-from .matcher import Judge, TrialMatch, Verdict, match_trial, registry_conflicts
+from .breakdown import Breakdown
+from .matcher import Judge, JudgeError, TrialMatch, Verdict, match_trial, registry_conflicts
 from .profile import PatientProfile
+from .rules import RulesJudge
 from .trials import Trial, load_fixture
 
 
@@ -60,11 +62,17 @@ def _find(match: TrialMatch, text: str):
 def evaluate(cases: list[Case], trials: list[Trial], judge: Judge) -> dict:
     by_id = {trial.nct_id: trial for trial in trials}
     pairs, errors = [], []
+    verdicts: Counter[str] = Counter()
+    breakdown = Breakdown()
     right: Counter[str] = Counter()
     total: Counter[str] = Counter()
     review = proposed = rejected = 0
     for case in cases:
         match = match_trial(case.profile, by_id[case.nct_id], judge)
+        if getattr(judge, "failures", 0):
+            raise JudgeError(
+                f"Judge failed at {case.profile.patient_id}. No partial score published."
+            )
         predicted = match.status == "possible"
         pairs.append((case.possible, predicted))
         review += match.needs_human_review
@@ -80,14 +88,23 @@ def evaluate(cases: list[Case], trials: list[Trial], judge: Judge) -> dict:
             )
         for item in match.criteria:
             proposed += 1
+            verdicts[item.verdict] += 1
             rejected += bool(
-                {"missing_verdict", "invalid_citation", "unsupported_by_profile"}
+                {
+                    "missing_verdict",
+                    "invalid_citation",
+                    "unsupported_by_profile",
+                    "conflicting_verdicts",
+                }
                 & set(item.review_reasons)
             )
         for label in case.criteria:
             total[label.verdict] += 1
-            right[label.verdict] += _find(match, label.contains).verdict == label.verdict
+            item = _find(match, label.contains)
+            right[label.verdict] += item.verdict == label.verdict
+            breakdown.record(case.profile.patient_id, label.contains, label.verdict, item)
     precision, recall, f1 = _f1(pairs)
+    always = _f1([(truth, True) for truth, _ in pairs])
     return {
         "judge": judge.name,
         "cases": len(cases),
@@ -96,13 +113,20 @@ def evaluate(cases: list[Case], trials: list[Trial], judge: Judge) -> dict:
         "f1": round(f1, 3),
         "f1_95_interval": _interval(pairs),
         # Calling every trial possible needs no reasoning, so a useful judge must beat this.
-        "f1_if_always_possible": round(_f1([(truth, True) for truth, _ in pairs])[2], 3),
+        "always_possible": {
+            "precision": round(always[0], 3),
+            "recall": round(always[1], 3),
+            "f1": round(always[2], 3),
+        },
+        "criterion_types": breakdown.summary(),
+        "criterion_errors": breakdown.errors,
         "confusion": {
             "true_possible": pairs.count((True, True)),
             "missed_possible": pairs.count((True, False)),
             "wrongly_possible": pairs.count((False, True)),
             "true_ruled_out": pairs.count((False, False)),
         },
+        "all_criterion_verdicts": dict(sorted(verdicts.items())),
         "key_criteria_correct": {k: f"{right[k]}/{total[k]}" for k in sorted(total)},
         "rejected_verdicts": f"{rejected}/{proposed}",
         "sent_to_human_review": review,
@@ -112,36 +136,59 @@ def evaluate(cases: list[Case], trials: list[Trial], judge: Judge) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Evaluate a judge on 50 synthetic cases.")
-    parser.add_argument("--judge", choices=["keyword", "astra"], default="keyword")
+    parser.add_argument(
+        "--judge", choices=["keyword", "rules", "astra", "cascade"], default="keyword"
+    )
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--limit", type=int, help="Evaluate only the first N cases.")
+    selection.add_argument("--case-id", action="append", help="Repeat to replay selected cases.")
     parser.add_argument("--confirm-cost", action="store_true", help="Allow paid API calls.")
     parser.add_argument("--data", type=Path, default=Path("evals"), help="Default: ./evals")
     parser.add_argument("--output", type=Path, help="Write the full report as JSON.")
     args = parser.parse_args(argv)
 
     cases = load_cases(args.data / "cases.jsonl")
+    if args.limit is not None:
+        if not 1 <= args.limit <= len(cases):
+            parser.error("--limit outside the available case range")
+        cases = cases[: args.limit]
+    if args.case_id:
+        wanted = set(args.case_id)
+        cases = [case for case in cases if case.profile.patient_id in wanted]
+        if len(cases) != len(wanted):
+            parser.error("Unknown or duplicate patient ID in the dataset")
+    if not cases:
+        parser.error("No cases selected")
     trials = load_fixture(args.data / "trials.json")
-    judge: Judge = KeywordJudge()
-    if args.judge == "astra":
+    judge: Judge = RulesJudge() if args.judge == "rules" else KeywordJudge()
+    if args.judge in ("astra", "cascade"):
         by_id = {trial.nct_id: trial for trial in trials}
         paid = [(case.profile, by_id[case.nct_id]) for case in cases]
         paid = [pair for pair in paid if not registry_conflicts(*pair)]
-        print(f"{len(paid)} paid requests, roughly ${estimate_cost(paid):.2f}", file=sys.stderr)
+        estimate = estimate_cascade_cost if args.judge == "cascade" else estimate_cost
+        print(f"{len(paid)} pairs before caching, roughly ${estimate(paid):.2f}", file=sys.stderr)
         if not args.confirm_cost:
             print("Nothing was sent. Add --confirm-cost to run it.", file=sys.stderr)
             return 2
         try:
-            judge = AstraJudge(cache_dir=Path("data/astra_cache"))
-        except openai.OpenAIError as exc:
-            print(f"Cannot start: {exc}", file=sys.stderr)
+            factory = CascadeJudge if args.judge == "cascade" else AstraJudge
+            judge = factory(cache_dir=Path("data") / f"{args.judge}_cache")
+        except openai.OpenAIError:
+            print("Cannot start the API client. Check the local configuration.", file=sys.stderr)
             return 1
 
     try:
         report = evaluate(cases, trials, judge)
-    except openai.AuthenticationError:
-        print("OpenAI rejected the API key.", file=sys.stderr)
+    except (openai.OpenAIError, JudgeError):
+        print(
+            "Evaluation stopped after a model error. No partial score published.", file=sys.stderr
+        )
+        if hasattr(judge, "usage_report"):
+            print(json.dumps(judge.usage_report()), file=sys.stderr)
         return 1
     if isinstance(judge, AstraJudge):
-        report["spent_usd"] = round(judge.spent, 2)
+        report["spent_usd"] = round(judge.spent, 8)
+        report["usage"] = judge.usage_report()
     text = json.dumps(report, indent=2, ensure_ascii=False)
     if args.output:
         args.output.write_text(text + "\n", encoding="utf-8")
