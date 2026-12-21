@@ -65,3 +65,19 @@ def test_api_failure_cannot_inflate_possible_recall(monkeypatch, tmp_path, capsy
     assert not target.exists()
     logs = capsys.readouterr()
     assert "private diagnostic" not in logs.err and not logs.out
+
+
+def test_every_offline_quote_resolves_to_its_original_source():
+    trials = {trial.nct_id: trial for trial in load_fixture(DATA / "trials.json")}
+    cases = ev.load_cases(DATA / "cases.jsonl")
+    for judge in (ev.KeywordJudge(), RulesJudge()):
+        checked = 0
+        for case in cases:
+            trial = trials[case.nct_id]
+            match = ev.match_trial(case.profile, trial, judge)
+            for item in match.criteria:
+                assert item.evidence_quote
+                source = trial.eligibility_text[item.start_offset : item.end_offset]
+                assert source == item.evidence_quote
+                checked += 1
+        assert checked == 988  # Two registry age conflicts bypass the judge.

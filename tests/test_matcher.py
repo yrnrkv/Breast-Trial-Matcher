@@ -1,12 +1,12 @@
 """Citation checks, grouping, ranking and the paid-call guards. No network, no cost."""
 
+import asyncio
 import json
 from pathlib import Path
 
 import httpx
 import openai
 import pytest
-from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
 from trial_matcher import evaluate as evaluation
@@ -276,11 +276,18 @@ def test_every_label_names_one_top_level_criterion() -> None:
 def test_api_returns_ranked_matches(monkeypatch) -> None:
     monkeypatch.setenv("TRIALS_PATH", str(ROOT / "evals/trials.json"))
     path = sorted((ROOT / "examples/patients").glob("*.json"))[0]
-    client = TestClient(app)
-    response = client.post("/match", json=load_profile(path).model_dump())
-    assert response.status_code == 200
-    assert response.json()[0]["judge"] == "keyword-baseline"
-    assert client.post("/match", json={"age": 50}).status_code == 422
+
+    async def requests():
+        async with httpx.AsyncClient(
+            transport=httpx.ASGITransport(app=app), base_url="http://test"
+        ) as client:
+            response = await client.post("/match", json=load_profile(path).model_dump())
+            assert response.status_code == 200
+            assert response.json()[0]["judge"] == "keyword-baseline"
+            invalid = await client.post("/match", json={"age": 50})
+            assert invalid.status_code == 422
+
+    asyncio.run(requests())
 
 
 def test_demo_runs_with_the_free_judge(monkeypatch) -> None:
