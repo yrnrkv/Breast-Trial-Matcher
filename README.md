@@ -1,6 +1,6 @@
 # Breast Trial Matcher
 
-[![Python checks](https://github.com/yrnrkv/demo/actions/workflows/ci.yml/badge.svg)](https://github.com/yrnrkv/demo/actions/workflows/ci.yml)
+[![Python checks](https://github.com/yrnrkv/Breast-Trial-Matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/yrnrkv/Breast-Trial-Matcher/actions/workflows/ci.yml)
 
 Screen a fictional breast cancer profile against recruiting trials, inspect the
 exact wording behind each verdict and prioritise recruiting sites in Hong Kong
@@ -175,7 +175,7 @@ incremental runs including the smoke test.
 
 ## Streamlit Community Cloud
 
-Select `yrnrkv/demo`, branch `main`, entry point `app.py` and Python 3.12.
+Select `yrnrkv/Breast-Trial-Matcher`, branch `main`, entry point `app.py` and Python 3.12.
 [Community Cloud uses the committed uv.lock](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies).
 The public portfolio demo should run with **no secrets**. It uses bundled trials
 and a fixed profile selector, with no free-text patient input.
