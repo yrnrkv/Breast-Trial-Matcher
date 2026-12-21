@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+.env
+.env.*
+.DS_Store
+data/
+*.db
+*.sqlite*
+
+# Local secrets and model artifacts
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key

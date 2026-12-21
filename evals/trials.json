@@ -1,0 +1,153 @@
+[
+ {
+  "nct_id": "NCT07207070",
+  "title": "A Randomised, Open-label, Multicentre Phase III Clinical Study to Evaluate the Efficacy and Safety of JS105 Combined With Dalpiciclib and Fulvestrant Compared With Dalpiciclib and Fulvestrant in Patients With PIK3CA-mutated, HR-positive, HER2-negative Recurrent or Metastatic Breast Cancer.",
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "minimum_age": "18 Years",
+  "maximum_age": "75 Years",
+  "sex": "ALL",
+  "eligibility_text": "Inclusion Criteria:\n\n1. At the time of signing the consent form, age must be between 18 and 75 years old, males and females;\n2. Patients with unresectable PIK3CA-mutated HR-positive HER2-negative recurrent or metastatic breast cancer;\n3. Consent to provide tumour tissue or blood samples to determine the PIK3CA mutation status;\n4. ECOG 0 or 1;\n5. At least one measurable lesion as per RECIST v1.1, or only bone metastases;\n6. Expected survival≥12 weeks;\n7. Good organ function;\n8. Patients voluntarily join the study and sign the informed consent;\n\nExclusion Criteria:\n\n1. Previously treated with fulvestrant or PI3K/AKT/mTOR inhibitors;\n2. Presence of untreated or active central nervous system (CNS) metastases;\n3. Presence of significant clinical symptoms or uncontrolled pleural effusion, ascites, or pericardial effusion that require repeated drainage (once a month or more frequently);\n4. Untreated spinal cord compression, or previously treated spinal cord compression without clinical evidence of disease stability for at least 4 weeks prior to the first study treatment;\n5. Have received other anti-tumor treatment within 2-4 weeks before the first dose;\n6. Toxicities from prior anti-tumor therapy that have not recovered to ≤ Grade 1;\n7. Coexisting uncontrolled accompanying diseases, including but not limited to: history of type I diabetes or uncontrolled type II diabetes, presence of active infection, severe cardiovascular or cerebrovascular diseases, etc;\n8. Having another malignant tumour within the last 5 years prior to the first study treatment, except for malignancies that are expected to be cured after treatment;\n9. Active hepatitis B or C;\n10. Known hypersensitivity to any of the study drugs or their excipients;\n11. Pregnant or breastfeeding females;\n12. Presence of other serious physical or mental illnesses or laboratory abnormalities that may increase the risk of participation in the study, affect treatment compliance, or interfere with study results, as judged by the investigator;",
+  "locations": [
+   {
+    "facility": "Chinese Acadamy of Medical Sciences and Peking Union Medical College",
+    "status": "RECRUITING",
+    "city": "Beijing",
+    "state": "Beijing Municipality",
+    "country": "China"
+   },
+   {
+    "facility": "Henan Provincial Cancer Hospital",
+    "status": "RECRUITING",
+    "city": "Zhengzhou",
+    "state": "Henan",
+    "country": "China"
+   }
+  ]
+ },
+ {
+  "nct_id": "NCT07457359",
+  "title": "Neoadjuvant Toripalimab Plus SBRT for Chemo-Resistant Triple-Negative Breast Cancer",
+  "conditions": [
+   "TNBC, Triple Negative Breast Cancer"
+  ],
+  "minimum_age": "18 Years",
+  "maximum_age": "75 Years",
+  "sex": "FEMALE",
+  "eligibility_text": "Inclusion Criteria:\n\n* Female, age 18-75 years, newly diagnosed invasive breast cancer.\n* Histologically confirmed triple-negative phenotype: ER \\< 1 %, PR \\< 1 % by IHC, HER2 negative (IHC 0/1+ or IHC 2+ with ISH negative).\n* Clinical stage II-III (T2-4 or N1-3, M0).\n* Completed 2 cycles of standard neoadjuvant chemotherapy (taxane ± anthracycline ± platinum) and assessed as non-responder: stable disease (SD) or progressive disease (PD) by RECIST 1.1.\n* ECOG performance status 0 or 1.\n* Radiation oncologist confirms suitability for SBRT and subsequent standard post-operative radiotherapy.\n* Adequate organ function within 14 days before enrollment: WBC ≥ 2 000/µL, ANC ≥ 1 500/µL, platelets ≥ 100 000/µL, Hb ≥ 9 g/dL; Serum creatinine ≤ 2 mg/dL or GFR ≥ 40 mL/min; AST/ALT ≤ 2.5 × ULN, total bilirubin ≤ ULN (≤ 3 mg/dL if Gilbert syndrome); INR ≤ 1.5 (on anticoagulation allowed if therapeutic range)\n* Negative HIV, HBV surface antigen, and HCV antibody (or HBV DNA / HCV RNA negative if false-positive).\n\nExclusion Criteria:\n\n* Inflammatory breast cancer.\n* Any other malignancy requiring treatment within the past 3 years (except adequately treated basal-cell skin carcinoma or cervical CIS).\n* Active autoimmune disease, immunodeficiency, or systemic steroids \\> 10 mg/day prednisone equivalent within 2 years.\n* Clinically significant cardiovascular disease (unstable angina, NYHA III/IV heart failure, recent MI).\n* Prior radiotherapy to the breast or chest wall.\n* Active infection requiring systemic therapy.\n* Known intolerance or hypersensitivity to toripalimab, paclitaxel, or carboplatin.\n* Pregnant or lactating women.",
+  "locations": [
+   {
+    "facility": "The Department of Radiation Oncology，the Second Affiliated Hospital of Zhejiang University School of Medicine, hangzhou, zhejiang",
+    "status": "RECRUITING",
+    "city": "Hangzhou",
+    "state": null,
+    "country": "China"
+   }
+  ]
+ },
+ {
+  "nct_id": "NCT05350722",
+  "title": "Single-dose Preoperative Partial Breast Irradiation in Low-risk Breast Cancer Patients",
+  "conditions": [
+   "Breast Cancer"
+  ],
+  "minimum_age": "40 Years",
+  "maximum_age": null,
+  "sex": "FEMALE",
+  "eligibility_text": "Inclusion Criteria:\n\n* WHO performance scale ≤2.\n* Females at least 50 years of age with unifocal cT1N0 breast cancer on mammography, ultrasound and MRI.\n\n  * Patients with an indication for chemotherapy or HER2-targeted therapy according to Dutch National Oncoline Guidelines or own hospital protocols are not eligible. Patients with an indication for endocrine therapy are eligible.\n  * Tumor size as assessed on MRI.\n* On tumor biopsy:\n\n  * Bloom-Richardson grade 1 or 2.\n  * Non-lobular invasive histological type carcinoma.\n  * LCIS or (non-extensive) DCIS is accepted.\n  * ER positive tumor receptor.\n  * HER2 negative tumor.\n* Tumor-negative sentinel node (excluding isolated tumor cells).\n* Adequate communication and understanding skills of the Dutch language.\n\nExclusion Criteria:\n\n* Legal incapacity.\n* BRCA1, BRCA2 or CHEK2 gene mutation.\n* Distant metastasis.\n* Previous history of breast cancer or DCIS.\n* Other type of malignancy within 5 years before breast cancer diagnosis. Patients with adequately treated malignancy longer than 5 years before breast cancer diagnosis are eligible for inclusion.\n* For adequately treated carcinoma in situ of the cervix or basal cell carcinoma of the skin no specific time span to breast cancer diagnosis is required for inclusion.\n* Collagen synthesis disease.\n* Signs of extensive DCIS component on histological biopsy or on imaging (e.g. no extensive calcifications on mammography).\n* Invasive lobular carcinoma.\n* MRI absolute contraindications as defined by the Department of Radiology.\n* Nodal involvement with cytological or histological confirmation.\n* Indication for treatment with (neo-)adjuvant chemotherapy.\n* Non-feasible dosimetric RT plan.",
+  "locations": [
+   {
+    "facility": "GenesisCare",
+    "status": "NOT_YET_RECRUITING",
+    "city": "Sydney",
+    "state": null,
+    "country": "Australia"
+   },
+   {
+    "facility": "Flevoziekenhuis",
+    "status": "RECRUITING",
+    "city": "Almere Stad",
+    "state": null,
+    "country": "Netherlands"
+   },
+   {
+    "facility": "Ziekenhuis Amstelland",
+    "status": "RECRUITING",
+    "city": "Amstelveen",
+    "state": null,
+    "country": "Netherlands"
+   },
+   {
+    "facility": "Amsterdam UMC",
+    "status": "RECRUITING",
+    "city": "Amsterdam",
+    "state": null,
+    "country": "Netherlands"
+   },
+   {
+    "facility": "Canisius Wilhelmina Ziekenhuis",
+    "status": "RECRUITING",
+    "city": "Nijmegen",
+    "state": null,
+    "country": "Netherlands"
+   },
+   {
+    "facility": "Radboud UMC",
+    "status": "RECRUITING",
+    "city": "Nijmegen",
+    "state": null,
+    "country": "Netherlands"
+   },
+   {
+    "facility": "Zaans Medisch Centrum",
+    "status": "RECRUITING",
+    "city": "Zaandam",
+    "state": null,
+    "country": "Netherlands"
+   }
+  ]
+ },
+ {
+  "nct_id": "NCT07486089",
+  "title": "Dual-Target CAR-NK Cells for Advanced Breast Cancer (HER2+ and TNBC)",
+  "conditions": [
+   "Breast Cancer (Locally Advanced or Metastatic)",
+   "HER2-positive Breast Cancer",
+   "Triple-Negative Breast Cancer (TNBC)"
+  ],
+  "minimum_age": "18 Years",
+  "maximum_age": "75 Years",
+  "sex": "ALL",
+  "eligibility_text": "Inclusion Criteria:\n\n* Histologically confirmed breast carcinoma that is locally advanced, unresectable, or metastatic.\n* Disease subtype: HER2-positive breast cancer or triple-negative breast cancer (TNBC).\n* Progression after, intolerance to, or ineligibility for standard therapies appropriate for the disease subtype and line of therapy.\n* At least one measurable lesion per RECIST v1.1.\n* Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.\n* ECOG performance status 0-1.\n* Adequate organ function (example thresholds): ANC ≥ 1.0 x 10\\^9/L; platelets ≥ 75 x 10\\^9/L; hemoglobin\n\n  * 8 g/dL; AST/ALT ≤ 3x ULN (≤ 5x with liver metastases); total bilirubin ≤ 1.5x ULN; creatinine clearance\n  * 50 mL/min.\n* Left ventricular ejection fraction (LVEF) ≥ 45% and no uncontrolled cardiac arrhythmia.\n* Negative pregnancy test for participants of childbearing potential; agreement to use effective contraception during study treatment and for 6 months after last CAR-NK infusion.\n* Ability to understand and willingness to sign informed consent.\n\nExclusion Criteria:\n\n* Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids.\n* Prior gene-modified cellular therapy (e.g., CAR-T or CAR-NK) within 6 months or unresolved grade ≥ 2 toxicity from prior cellular therapy.\n* Clinically significant active autoimmune disease requiring systemic immunosuppression (physiologic steroid replacement permitted).\n* Uncontrolled infection, including uncontrolled HBV, HCV, or HIV infection (controlled infections may be eligible per investigator).\n* History of severe hypersensitivity to fludarabine or cyclophosphamide.\n* Pregnant or breastfeeding.\n* Concurrent participation in another interventional study that could confound safety or efficacy assessments.\n* Any condition that, in the investigator's judgment, would make the participant unsuitable for the study (e.g., uncontrolled comorbidity, inability to comply with protocol procedures).",
+  "locations": [
+   {
+    "facility": "Peking University Shenzhen Hospital",
+    "status": "RECRUITING",
+    "city": "Shenzhen",
+    "state": "Guangdong",
+    "country": "China"
+   }
+  ]
+ },
+ {
+  "nct_id": "NCT04669873",
+  "title": "Accelerated Partial Breast Irradiation Versus Standard or Hypofractionated Whole-Breast Irradiation, in Early Breast Cancer, After Breast-conserving Surgery",
+  "conditions": [
+   "Malignant Neoplasm of Breast"
+  ],
+  "minimum_age": "50 Years",
+  "maximum_age": "90 Years",
+  "sex": "FEMALE",
+  "eligibility_text": "Inclusion Criteria:\n\n* Information to the patient and signed informed consent;\n* Women aged ≥50 years\n* Breast conserving surgery\n* Pathologic tumor size \\< 3 cm (maximum microscopic diameter of the invasive component)\n* Invasive adenocarcinoma (except classic invasive lobular carcinoma)\n* Unifocal disease\n* Histopathologic grades I or II\n* Eastern Cooperative Oncology Group (ECOG) 0-1\n* Lymphovascular invasion absent\n* Negative axillary lymph nodes\n* Minimum microscopic margins of non-cancerous tissue of 2mm (excluding deep margin when in deep fascia)\n* No prior breast or mediastinal radiotherapy\n* No hematogenous metastases\n\nExclusion Criteria:\n\n* Previous malignancy (except non-melanomatous skin cancer)\n* Mastectomy\n* Classical-Type Invasive Lobular Carcinoma\n* Neoadjuvant chemotherapy\n* Human Epidermal growth factor Receptor-type 2 positive (HER2+)\n* Triple-negative breast cancers\n* Intravascular lymphoma present\n* Contraindications to radiotherapy.\n* No geographical, social or psychologic reasons that would prevent study follow",
+  "locations": [
+   {
+    "facility": "IBCC Oncologia",
+    "status": "RECRUITING",
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "country": "Brazil"
+   }
+  ]
+ }
+]

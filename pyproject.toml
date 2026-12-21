@@ -1,0 +1,43 @@
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[project]
+name = "breast-trial-matcher"
+version = "0.1.0"
+description = "Match synthetic breast cancer profiles to recruiting trials with cited evidence."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "httpx>=0.28.1,<1",
+  "openai>=2,<3",
+  "pydantic>=2.11,<3",
+  "streamlit>=1.40,<2",
+  "uvicorn>=0.30,<1",
+]
+
+[project.scripts]
+trial-ingest = "trial_matcher.cli:main"
+trial-match = "trial_matcher.match_cli:main"
+trial-eval = "trial_matcher.evaluate:main"
+
+[tool.uv.build-backend]
+module-name = "trial_matcher"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.4,<10",
+  "ruff>=0.12,<1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]

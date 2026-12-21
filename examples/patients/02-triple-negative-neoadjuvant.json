@@ -1,0 +1,37 @@
+{
+  "patient_id": "SYN-B01",
+  "synthetic": true,
+  "age": 47,
+  "sex": "FEMALE",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "languages": [
+    "English",
+    "Cantonese"
+  ],
+  "er": "negative",
+  "pr": "negative",
+  "her2": "negative",
+  "receptor_detail": "ER 0%, PR 0%, HER2 IHC 0",
+  "histology": "invasive ductal carcinoma",
+  "stage": "III",
+  "tnm": "T3 N1 M0",
+  "metastatic_sites": [],
+  "prior_treatments": [
+    "paclitaxel",
+    "carboplatin"
+  ],
+  "treatment_response": "stable disease by RECIST 1.1 after 2 cycles of neoadjuvant chemotherapy",
+  "ecog": 0,
+  "menopausal_status": "premenopausal",
+  "pregnant_or_breastfeeding": false,
+  "organ_function": "ANC 3.1 x10^9/L, platelets 220 x10^9/L, Hb 12.4 g/dL, creatinine clearance 88 mL/min, AST/ALT and bilirubin within normal limits, INR 1.0",
+  "infections": {
+    "HIV": "negative",
+    "hepatitis B": "surface antigen negative",
+    "hepatitis C": "antibody negative"
+  },
+  "comorbidities": [],
+  "prior_cancers": [],
+  "allergies": []
+}

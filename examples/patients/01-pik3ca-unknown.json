@@ -1,0 +1,40 @@
+{
+  "patient_id": "SYN-A04",
+  "synthetic": true,
+  "age": 54,
+  "sex": "FEMALE",
+  "city": "Hong Kong",
+  "country": "Hong Kong",
+  "languages": [
+    "English",
+    "Cantonese"
+  ],
+  "er": "positive",
+  "pr": "positive",
+  "her2": "negative",
+  "histology": "invasive ductal carcinoma",
+  "stage": "IV",
+  "metastatic_sites": [
+    "bone",
+    "liver"
+  ],
+  "cns_metastases": "none on MRI",
+  "measurable_disease": true,
+  "prior_treatments": [
+    "letrozole",
+    "palbociclib"
+  ],
+  "treatment_response": "progressed on letrozole plus palbociclib; last dose 8 weeks ago",
+  "ecog": 1,
+  "menopausal_status": "postmenopausal",
+  "pregnant_or_breastfeeding": false,
+  "organ_function": "ANC 3.1 x10^9/L, platelets 220 x10^9/L, Hb 12.4 g/dL, creatinine clearance 88 mL/min, AST/ALT and bilirubin within normal limits, INR 1.0",
+  "infections": {
+    "HIV": "negative",
+    "hepatitis B": "surface antigen negative",
+    "hepatitis C": "antibody negative"
+  },
+  "comorbidities": [],
+  "prior_cancers": [],
+  "allergies": []
+}

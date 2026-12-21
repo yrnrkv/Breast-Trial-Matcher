@@ -1,0 +1,44 @@
+{
+  "patient_id": "SYN-D01",
+  "synthetic": true,
+  "age": 51,
+  "sex": "FEMALE",
+  "city": "Shenzhen",
+  "country": "China",
+  "languages": [
+    "English",
+    "Cantonese"
+  ],
+  "er": "negative",
+  "pr": "negative",
+  "her2": "positive",
+  "receptor_detail": "HER2 IHC 3+ on archival tissue",
+  "histology": "invasive ductal carcinoma",
+  "stage": "IV",
+  "metastatic_sites": [
+    "liver",
+    "lung"
+  ],
+  "cns_metastases": "none on MRI",
+  "measurable_disease": true,
+  "prior_treatments": [
+    "trastuzumab",
+    "pertuzumab",
+    "docetaxel",
+    "trastuzumab deruxtecan"
+  ],
+  "treatment_response": "progressed after every standard HER2-directed line",
+  "ecog": 1,
+  "menopausal_status": "postmenopausal",
+  "pregnant_or_breastfeeding": false,
+  "organ_function": "ANC 3.1 x10^9/L, platelets 220 x10^9/L, Hb 12.4 g/dL, creatinine clearance 88 mL/min, AST/ALT and bilirubin within normal limits, INR 1.0",
+  "lvef_percent": 60.0,
+  "infections": {
+    "HIV": "negative",
+    "hepatitis B": "surface antigen negative",
+    "hepatitis C": "antibody negative"
+  },
+  "comorbidities": [],
+  "prior_cancers": [],
+  "allergies": []
+}

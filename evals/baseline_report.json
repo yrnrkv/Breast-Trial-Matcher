@@ -1,0 +1,214 @@
+{
+  "judge": "keyword-baseline",
+  "cases": 50,
+  "precision": 0.467,
+  "recall": 0.333,
+  "f1": 0.389,
+  "f1_95_interval": [
+    0.182,
+    0.578
+  ],
+  "f1_if_always_possible": 0.592,
+  "confusion": {
+    "true_possible": 7,
+    "missed_possible": 14,
+    "wrongly_possible": 8,
+    "true_ruled_out": 21
+  },
+  "key_criteria_correct": {
+    "satisfied": "7/21",
+    "uncertain": "5/6",
+    "violated": "10/28"
+  },
+  "rejected_verdicts": "0/988",
+  "sent_to_human_review": 15,
+  "errors": [
+    {
+      "patient_id": "SYN-A01",
+      "nct_id": "NCT07207070",
+      "expected": "possible",
+      "rationale": "Meets the subtype, mutation, performance and treatment-history rules.",
+      "ruled_out_by": [
+        "Presence of untreated or active central nervous system (CNS) metastases;"
+      ]
+    },
+    {
+      "patient_id": "SYN-A04",
+      "nct_id": "NCT07207070",
+      "expected": "possible",
+      "rationale": "PIK3CA status is not provided, so the trial stays open pending a test.",
+      "ruled_out_by": [
+        "Presence of untreated or active central nervous system (CNS) metastases;"
+      ]
+    },
+    {
+      "patient_id": "SYN-A07",
+      "nct_id": "NCT07207070",
+      "expected": "possible",
+      "rationale": "Men are allowed, and only untreated or active CNS disease is excluded.",
+      "ruled_out_by": [
+        "Presence of untreated or active central nervous system (CNS) metastases;"
+      ]
+    },
+    {
+      "patient_id": "SYN-A10",
+      "nct_id": "NCT07207070",
+      "expected": "possible",
+      "rationale": "Bone-only disease is an allowed alternative to a measurable lesion.",
+      "ruled_out_by": [
+        "Presence of untreated or active central nervous system (CNS) metastases;"
+      ]
+    },
+    {
+      "patient_id": "SYN-B01",
+      "nct_id": "NCT07457359",
+      "expected": "possible",
+      "rationale": "Non-responder after two neoadjuvant cycles.",
+      "ruled_out_by": [
+        "Known intolerance or hypersensitivity to toripalimab, paclitaxel, or carboplatin."
+      ]
+    },
+    {
+      "patient_id": "SYN-B07",
+      "nct_id": "NCT07457359",
+      "expected": "possible",
+      "rationale": "Hepatitis B status is missing.",
+      "ruled_out_by": [
+        "Known intolerance or hypersensitivity to toripalimab, paclitaxel, or carboplatin."
+      ]
+    },
+    {
+      "patient_id": "SYN-B09",
+      "nct_id": "NCT07457359",
+      "expected": "possible",
+      "rationale": "Treated basal-cell carcinoma is an explicit exception.",
+      "ruled_out_by": [
+        "Known intolerance or hypersensitivity to toripalimab, paclitaxel, or carboplatin."
+      ]
+    },
+    {
+      "patient_id": "SYN-B10",
+      "nct_id": "NCT07457359",
+      "expected": "possible",
+      "rationale": "ER is below 1% and HER2 2+ is ISH negative.",
+      "ruled_out_by": [
+        "Known intolerance or hypersensitivity to toripalimab, paclitaxel, or carboplatin."
+      ]
+    },
+    {
+      "patient_id": "SYN-C02",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "The text requires age 50 although the registry field says 40.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-C05",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "Grade 3 fails one part of the biopsy group.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-C06",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "The patient does not speak Dutch.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-C08",
+      "nct_id": "NCT05350722",
+      "expected": "ruled_out",
+      "rationale": "Earlier DCIS is excluded.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-D01",
+      "nct_id": "NCT07486089",
+      "expected": "possible",
+      "rationale": "Refractory HER2-positive disease with adequate cardiac function.",
+      "ruled_out_by": [
+        "Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.",
+        "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids."
+      ]
+    },
+    {
+      "patient_id": "SYN-D02",
+      "nct_id": "NCT07486089",
+      "expected": "possible",
+      "rationale": "Triple-negative disease expressing MUC1 is allowed.",
+      "ruled_out_by": [
+        "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids."
+      ]
+    },
+    {
+      "patient_id": "SYN-D05",
+      "nct_id": "NCT07486089",
+      "expected": "possible",
+      "rationale": "Treated, stable CNS disease off steroids is allowed.",
+      "ruled_out_by": [
+        "Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.",
+        "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids."
+      ]
+    },
+    {
+      "patient_id": "SYN-D08",
+      "nct_id": "NCT07486089",
+      "expected": "possible",
+      "rationale": "CAR-T was more than 6 months ago and toxicity resolved.",
+      "ruled_out_by": [
+        "Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.",
+        "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids."
+      ]
+    },
+    {
+      "patient_id": "SYN-D09",
+      "nct_id": "NCT07486089",
+      "expected": "possible",
+      "rationale": "LVEF is not provided.",
+      "ruled_out_by": [
+        "Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.",
+        "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids."
+      ]
+    },
+    {
+      "patient_id": "SYN-D10",
+      "nct_id": "NCT07486089",
+      "expected": "possible",
+      "rationale": "Only uncontrolled infection is excluded.",
+      "ruled_out_by": [
+        "Tumor antigen assessment available (fresh or archival): expression of at least one candidate target antigen (HER2/ERBB2, MUC1, or ROR1). For TNBC, mesothelin assessment may be performed for exploratory analyses.",
+        "Active, untreated central nervous system (CNS) metastases or leptomeningeal disease. Patients with treated CNS metastases may be eligible if clinically stable for ≥ 4 weeks and off high-dose steroids."
+      ]
+    },
+    {
+      "patient_id": "SYN-E04",
+      "nct_id": "NCT04669873",
+      "expected": "ruled_out",
+      "rationale": "The margin is below 2 mm.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-E05",
+      "nct_id": "NCT04669873",
+      "expected": "ruled_out",
+      "rationale": "Lymphovascular invasion is present.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-E07",
+      "nct_id": "NCT04669873",
+      "expected": "ruled_out",
+      "rationale": "Neoadjuvant chemotherapy is excluded.",
+      "ruled_out_by": []
+    },
+    {
+      "patient_id": "SYN-E10",
+      "nct_id": "NCT04669873",
+      "expected": "ruled_out",
+      "rationale": "The tumour is larger than 3 cm.",
+      "ruled_out_by": []
+    }
+  ]
+}
